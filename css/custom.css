@@ -124,13 +124,27 @@ body,
   /* background: linear-gradient(135deg, #1a1c20 0%, #121212 100%) !important; */
 }
 
-/* 2. 适配页脚背景 */
+/* 2. 暗黑模式页脚：暗夜极光渐变 + 顶部微光细线 */
+/* 暗黑模式页脚：暗夜极光渐变 + 顶部微光细线 */
 [data-theme="dark"] #footer {
-  background: #121212 !important; /* 或者用 rgba(18, 18, 18, 0.85) 带一点透明 */
+  background: linear-gradient(180deg, rgba(18, 18, 18, 0) 0%, #0d1f26 60%, #09181e 100%) !important;
+  border-top: 1px solid rgba(73, 177, 245, 0.18) !important;
+  padding-top: 24px !important;
+  padding-bottom: 24px !important;
 }
 
-/* 3. （可选）如果你希望暗黑模式下页脚文字更清晰 */
+/* 降低版权文字刺眼度，提升精致感 */
 [data-theme="dark"] #footer-wrap,
+[data-theme="dark"] #footer-wrap .copyright,
+[data-theme="dark"] #footer-wrap .framework-info {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
 [data-theme="dark"] #footer-wrap a {
-  color: rgba(255, 255, 255, 0.75) !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  transition: color 0.25s ease;
+}
+
+[data-theme="dark"] #footer-wrap a:hover {
+  color: #49b1f5 !important;
 }
