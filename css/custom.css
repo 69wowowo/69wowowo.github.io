@@ -113,3 +113,24 @@ body,
 #footer {
   font-family: "LXGW WenKai Screen", sans-serif !important;
 }
+
+/* ================= 暗黑模式适配 ================= */
+
+/* 1. 适配网页整体背景（把颜色改成你喜欢的深色） */
+[data-theme="dark"] body,
+[data-theme="dark"] #web_bg {
+  background: #121212 !important;
+  /* 如果你想要深色渐变，可以换成类似下面这样： */
+  /* background: linear-gradient(135deg, #1a1c20 0%, #121212 100%) !important; */
+}
+
+/* 2. 适配页脚背景 */
+[data-theme="dark"] #footer {
+  background: #121212 !important; /* 或者用 rgba(18, 18, 18, 0.85) 带一点透明 */
+}
+
+/* 3. （可选）如果你希望暗黑模式下页脚文字更清晰 */
+[data-theme="dark"] #footer-wrap,
+[data-theme="dark"] #footer-wrap a {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
