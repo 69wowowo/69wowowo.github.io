@@ -41,6 +41,11 @@
   color: #49b1f5;
 }
 
+/* 头图加载前的深海墨绿占位背景色 */
+#page-header {
+  background-color: #10242c !important;
+}
+
 /* 修改整站页面底色，让白色文章卡片更有层次 */
 /* #e6eceb 底色 + 极淡点阵 */
 body {
